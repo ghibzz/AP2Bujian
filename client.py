@@ -24,7 +24,6 @@ def log_client_activity_safe(thread_name, message):
     with client_log_lock:
         with open(CLIENT_LOG_FILE, "a", encoding="utf-8") as f:
             f.write(log_message)
-        print(log_message.strip())  # Opsional: cetak ke konsol juga
 # =================================================
 
 # ==============================================================================  
