@@ -39,6 +39,3 @@ if __name__ == '__main__':
     print("Simple User Profile API Server running on http://127.0.0.1:5000")
     print("Endpoint: GET /get_user_profile?user_id=1121")
     app.run(debug=False, threaded=True, use_reloader=False)
-
-
-.
